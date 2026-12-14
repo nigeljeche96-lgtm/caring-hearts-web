@@ -30,6 +30,7 @@ export type Database = {
           status: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -72,6 +73,7 @@ export type Database = {
           id: string
           paystack_reference: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           campaign_id: string
@@ -115,6 +117,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description: string
@@ -154,6 +157,7 @@ export type Database = {
           message: string
           subject: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -184,6 +188,7 @@ export type Database = {
           ticket_count: number
           total_price: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -217,6 +222,7 @@ export type Database = {
           note: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           entry_date?: string
@@ -242,6 +248,7 @@ export type Database = {
           is_active: boolean
           subscribed_at: string
         }
+        ComputedFields: never
         Insert: {
           email: string
           id?: string
@@ -265,6 +272,7 @@ export type Database = {
           rating: number
           reviewer_name: string
         }
+        ComputedFields: never
         Insert: {
           comment: string
           created_at?: string
@@ -296,6 +304,7 @@ export type Database = {
           notification_wellness: boolean | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -324,19 +333,20 @@ export type Database = {
       }
       saved_carts: {
         Row: {
-          cart_data: Json
+          cart_data: NonNullable<Json>
           id: string
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          cart_data?: Json
+          cart_data?: NonNullable<Json>
           id?: string
           updated_at?: string
           user_id: string
         }
         Update: {
-          cart_data?: Json
+          cart_data?: NonNullable<Json>
           id?: string
           updated_at?: string
           user_id?: string
@@ -350,6 +360,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -383,6 +394,7 @@ export type Database = {
           previous_experience: string | null
           special_skills: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           area_of_interest: string
@@ -430,6 +442,7 @@ export type Database = {
           created_at: string | null
           id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount?: number | null
           campaign_id?: string | null
