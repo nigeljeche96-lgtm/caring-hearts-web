@@ -1,6 +1,7 @@
 {
   "bookingSchedule": { "pending": "Pendiente de programación", "followUp": "Su profesional se pondrá en contacto con usted para acordar una fecha y hora." },
   "nav": {
+    "backToTop": "Volver arriba",
     "home": "Inicio",
     "about": "Sobre Nosotros",
     "mentalHealth": "Salud Mental",
@@ -294,6 +295,8 @@
     "findUsMap": "Encuéntranos en el Mapa"
   },
   "events": {
+    "dateToBeConfirmed": "Fecha por confirmar",
+    "datesPending": "Las fechas de nuestros eventos de 2027 están por confirmar. Los detalles de las entradas se compartirán pronto.",
     "heroTitle": "Eventos",
     "heroSubtitle": "Únete a nosotros en nuestros próximos eventos",
     "upcomingEvents": "Próximos Eventos",

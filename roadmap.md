@@ -41,3 +41,8 @@ Inputs needed from owner:
 - Practitioner registration numbers
 - Annual report / financial summary files
 - 2–4 real beneficiary stories with consent
+
+## Current request: event refresh and back-to-top
+- [x] Replace outdated events with 2027 editions and dates to be confirmed; remove old registration details.
+- [x] Add a localized site-wide back-to-top arrow.
+- [x] Verify events and arrow on desktop and mobile.

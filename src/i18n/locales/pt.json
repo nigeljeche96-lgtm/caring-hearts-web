@@ -1,6 +1,7 @@
 {
   "bookingSchedule": { "pending": "A aguardar agendamento", "followUp": "O seu profissional irá contactá-lo para combinar uma data e hora." },
   "nav": {
+    "backToTop": "Voltar ao topo",
     "home": "Início",
     "about": "Sobre Nós",
     "mentalHealth": "Saúde Mental",
@@ -294,6 +295,8 @@
     "findUsMap": "Encontre-Nos no Mapa"
   },
   "events": {
+    "dateToBeConfirmed": "Data a confirmar",
+    "datesPending": "As datas dos nossos eventos de 2027 estão por confirmar. Os detalhes dos bilhetes serão partilhados em breve.",
     "heroTitle": "Eventos",
     "heroSubtitle": "Junte-se aos nossos próximos eventos",
     "upcomingEvents": "Próximos Eventos",

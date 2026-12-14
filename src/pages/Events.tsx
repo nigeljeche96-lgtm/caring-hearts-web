@@ -2,7 +2,7 @@ import { useSiteCopy } from "@/i18n/useSiteCopy";
 import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Calendar, MapPin, Bell, Mail, Ticket } from "lucide-react";
+import { Calendar, MapPin, Bell, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import PageHero from "@/components/PageHero";
 import SectionHeading from "@/components/SectionHeading";
@@ -11,18 +11,15 @@ import eventsHero from "@/assets/events-hero.jpg";
 
 type EventItem = {
   title: string;
-  monthLabel: string;
   year: string;
-  dateNote: string;
   location: string;
   category: string;
-  registerUrl?: string;
 };
 
 const events: EventItem[] = [
-  { title: "Mental Health Awareness Golf Day", monthLabel: "NOV", year: "2026", dateNote: "Friday, 20 November 2026", location: "Eye of Africa Golf Estate", category: "Fundraising", registerUrl: "https://form.jotform.com/World_Changers_Org/golf-tournament" },
-  { title: "Prestige Gala Dinner (Inspired by Met Gala)", monthLabel: "DEC", year: "2026", dateNote: "Saturday, 12 December 2026", location: "Johannesburg", category: "Fundraising" },
-  { title: "Thrive Fest – Wellness Festival", monthLabel: "FEB", year: "2027", dateNote: "February 2027 – date to be confirmed", location: "Cape Town", category: "Wellness" },
+  { title: "Mental Health Awareness Golf Day", year: "2027", location: "Eye of Africa Golf Estate", category: "Fundraising" },
+  { title: "Prestige Gala Dinner (Inspired by Met Gala)", year: "2027", location: "Johannesburg", category: "Fundraising" },
+  { title: "Thrive Fest – Wellness Festival", year: "2027", location: "Cape Town", category: "Wellness" },
 ];
 
 const fadeUp = {
@@ -42,7 +39,7 @@ const Events = () => {
       {/* Events List */}
       <section className="section-padding">
         <div className="container mx-auto">
-          <SectionHeading label={t("events.eventsLabel")} title={t("events.eventsTitle")} description={tx("Save the date for our upcoming events. Ticket details will be shared soon.")} />
+          <SectionHeading label={t("events.eventsLabel")} title={t("events.eventsTitle")} description={t("events.datesPending")} />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {events.map((event, i) => (
@@ -50,33 +47,22 @@ const Events = () => {
                 className="bg-card rounded-xl shadow-soft border border-border overflow-hidden flex flex-col group hover:shadow-card transition-shadow">
                 <div className="w-full bg-primary flex items-center justify-center text-primary-foreground p-5 gap-4">
                   <div className="text-center">
-                    <span className="block text-xs uppercase font-semibold opacity-80">{tx(event.monthLabel)}</span>
+                    <span className="block text-xs uppercase font-semibold opacity-80">{t("events.dateToBeConfirmed")}</span>
                     <span className="block font-heading text-3xl font-bold">{event.year}</span>
                   </div>
                   <span className="ml-auto inline-flex items-center gap-1 bg-accent text-accent-foreground text-xs font-semibold px-3 py-1.5 rounded-full">
-                    {event.registerUrl ? <><Ticket className="w-3 h-3" /> {tx("Registration Open")}</> : <><Bell className="w-3 h-3" /> {tx("Coming Soon")}</>}
+                    <Bell className="w-3 h-3" /> {tx("Coming Soon")}
                   </span>
                 </div>
                 <div className="p-5 flex-1 flex flex-col">
                   <span className="text-xs font-medium text-accent">{tx(event.category)}</span>
-                  <h3 className="font-heading text-lg font-semibold text-foreground mt-1">{tx(event.title)}</h3>
+                  <h3 className="font-heading text-lg font-semibold text-foreground mt-1">{tx(event.title)} {event.year}</h3>
                   <div className="flex flex-wrap gap-4 mt-3 text-xs text-muted-foreground">
-                    <span className="flex items-center gap-1"><Calendar className="w-3.5 h-3.5" /> {tx(event.dateNote)}</span>
+                    <span className="flex items-center gap-1"><Calendar className="w-3.5 h-3.5" /> {t("events.dateToBeConfirmed")}</span>
                     <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> {tx(event.location)}</span>
                   </div>
-                  {event.registerUrl ? (
-                    <>
-                      <p className="text-xs text-muted-foreground mt-4 italic"> {tx("Individual – R3 000 · Four-Ball – R10 000. Includes 18 holes + cart access, lunch & drinks, contests and prize-giving dinner.")} </p>
-                      <Button asChild size="sm" className="mt-4 bg-hero-gradient text-primary-foreground hover:opacity-90">
-                        <a href={event.registerUrl} target="_blank" rel="noopener noreferrer">{tx("Register & Buy Tickets")}</a>
-                      </Button>
-                    </>
-                  ) : (
-                    <>
-                      <p className="text-xs text-muted-foreground mt-4 italic"> {tx("Ticket sales are not yet open. Visitors will be notified once tickets become available.")} </p>
-                      <Button size="sm" disabled className="mt-4 bg-muted text-muted-foreground cursor-not-allowed"> {tx("Tickets Coming Soon")} </Button>
-                    </>
-                  )}
+                  <p className="text-xs text-muted-foreground mt-4 italic"> {tx("Ticket sales are not yet open. Visitors will be notified once tickets become available.")} </p>
+                  <Button size="sm" disabled className="mt-4 bg-muted text-muted-foreground cursor-not-allowed"> {tx("Tickets Coming Soon")} </Button>
                 </div>
               </motion.div>
             ))}

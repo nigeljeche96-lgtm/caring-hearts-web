@@ -1,6 +1,7 @@
 {
   "bookingSchedule": { "pending": "Kusalindwe ukuhlelwa kwesikhathi", "followUp": "Umeluleki wakho uzoxhumana nawe ukuze nihlele usuku nesikhathi." },
   "nav": {
+    "backToTop": "Buyela phezulu",
     "home": "Ikhaya",
     "about": "Mayelana Nathi",
     "mentalHealth": "Impilo Yengqondo",
@@ -294,6 +295,8 @@
     "findUsMap": "Sithole Emephini"
   },
   "events": {
+    "dateToBeConfirmed": "Usuku lusazoqinisekiswa",
+    "datesPending": "Izinsuku zemicimbi yethu yango-2027 zisazoqinisekiswa. Imininingwane yamathikithi izokwabiwa maduze.",
     "heroTitle": "Imicimbi",
     "heroSubtitle": "Sijoyine emicimbini yethu ezayo ube yingxenye yoshintsho",
     "upcomingEvents": "Imicimbi Ezayo",

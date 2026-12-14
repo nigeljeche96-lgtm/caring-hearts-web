@@ -1,6 +1,7 @@
 {
   "bookingSchedule": { "pending": "Wag op skedulering", "followUp": "Jou professionele berader sal jou kontak om 'n datum en tyd te reël." },
   "nav": {
+    "backToTop": "Terug na bo",
     "home": "Tuis",
     "about": "Oor Ons",
     "mentalHealth": "Geestesgesondheid",
@@ -294,6 +295,8 @@
     "findUsMap": "Vind Ons Op Die Kaart"
   },
   "events": {
+    "dateToBeConfirmed": "Datum moet nog bevestig word",
+    "datesPending": "Die datums vir ons 2027-geleenthede moet nog bevestig word. Kaartjiebesonderhede sal binnekort gedeel word.",
     "heroTitle": "Geleenthede",
     "heroSubtitle": "Sluit aan by ons komende geleenthede",
     "upcomingEvents": "Komende Geleenthede",

@@ -1,6 +1,7 @@
 {
   "bookingSchedule": { "pending": "Awaiting scheduling", "followUp": "Your professional will contact you to arrange a date and time." },
   "nav": {
+    "backToTop": "Back to top",
     "home": "Home",
     "about": "About Us",
     "mentalHealth": "Mental Health",
@@ -277,6 +278,8 @@
     "findUsMap": "Find Us On The Map"
   },
   "events": {
+    "dateToBeConfirmed": "Date to be confirmed",
+    "datesPending": "Our 2027 event dates are to be confirmed. Ticket details will be shared soon.",
     "heroTitle": "Events",
     "heroSubtitle": "Join us at our upcoming events and be part of the change",
     "upcomingEvents": "Upcoming Events",
