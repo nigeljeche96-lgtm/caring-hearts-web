@@ -176,6 +176,52 @@ export type Database = {
         }
         Relationships: []
       }
+      donation_checkouts: {
+        Row: {
+          amount_cents: number
+          consent: Json | null
+          created_at: string
+          currency: string
+          id: string
+          measurement_claimed_at: string | null
+          paid_at: string | null
+          provider: string
+          provider_checkout_id: string | null
+          status: string
+          token_hash: string
+          transaction_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          amount_cents: number
+          consent?: Json | null
+          created_at?: string
+          currency?: string
+          id?: string
+          measurement_claimed_at?: string | null
+          paid_at?: string | null
+          provider: string
+          provider_checkout_id?: string | null
+          status?: string
+          token_hash: string
+          transaction_id?: string | null
+        }
+        Update: {
+          amount_cents?: number
+          consent?: Json | null
+          created_at?: string
+          currency?: string
+          id?: string
+          measurement_claimed_at?: string | null
+          paid_at?: string | null
+          provider?: string
+          provider_checkout_id?: string | null
+          status?: string
+          token_hash?: string
+          transaction_id?: string | null
+        }
+        Relationships: []
+      }
       event_tickets: {
         Row: {
           created_at: string

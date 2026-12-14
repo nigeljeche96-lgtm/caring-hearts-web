@@ -1377,5 +1377,20 @@
       "tip2": "Gcina izimiso ezilula: yidla, lala futhi unyakaze kancane nsuku zonke.",
       "tip3": "Yabelana ngezinkumbulo nabantu ababemazi othandekayo wakho, noma ujoyine iqembu lokusekela."
     }
-  }
+  },
+  "donationReceipt": {
+    "paidTitle": "Siyabonga ngomnikelo wakho",
+    "paidText": "Umhlinzeki wakho wokukhokha uqinisekisile umnikelo wakho. Siyabonga ngokweseka umsebenzi wethu.",
+    "pendingTitle": "Silinde ukuqinisekiswa kwenkokhelo",
+    "pendingText": "Asikayiqinisekisi le nkokhelo. Hlola irisidi lomhlינzeki wakho wokukhokha ngaphambi kokuzama futhi.",
+    "checkingTitle": "Sihlola umnikelo wakho",
+    "checkingText": "Sihlola ukuqinisekiswa kwenkokhelo yakho.",
+    "cancelledTitle": "Ukukhokha kukhanseliwe",
+    "cancelledText": "Ukukhokha kukhanseliwe. Ungakhetha inani bese uzama futhi.",
+    "failedTitle": "Inkokhelo ayiqediwe",
+    "failedText": "Hlola nomhlinzeki wakho wokukhokha ngaphambi kokuzama futhi.",
+    "checkAgain": "Hlola ukuqinisekiswa kwenkokhelo",
+    "cookieNotice": "Sisebenzisa amakhukhi abalulekile ukuze isayithi lisebenze. Ngemvume yakho, i-Google Analytics ilinganisa ukuvakasha nokukhokha iminikelo; i-Google Ads ilinganisa iminikelo eqinisekisiwe futhi isiza ukuthuthukisa imikhankaso yethu, kanti i-Google AdSense ibonisa izikhangiso. Akukho okukhethwayo okulayishwayo uze ukhethe.",
+    "privacyNotice": "Ukulinganisa okukhethwayo kuqala kuphela ngemva kokwamukela isigaba samakhukhi esifanele. Ngemvume yezikhangiso, i-Google Ads ithola amanani eminikelo eqinisekisiwe, uhlobo lwemali nezinkomba zokukhokha ukuze ilinganise futhi ithuthukise imikhankaso. Ngemvume yezibalo, i-Google Analytics ilinganisa ukukhokha neminikelo eqinisekisiwe. Asithumeli amagama abanikeli, ama-imeyili, imininingwane yamakhadi noma yolwazi lwezempilo nale micimbi. Ukuguqulwa okuthuthukisiwe nokumaketha kabusha okuhlobene nezempilo kuvaliwe. Sebenzisa izilungiselelo zamakhukhi ngezansi ukuze wenqabe noma uhoxise imvume. Amarekhodi okuqinisekisa inkokhelo agcinwa ngasese kanye nemvume ngesikhathi sokukhokha; ukwenqaba ukulandelela akuvimbi ukunikela."
+}
 }

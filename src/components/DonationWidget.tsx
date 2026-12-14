@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
 import { useExchangeRates } from "@/hooks/useExchangeRates";
+import { donationConsent, reportDonationCheckout } from "@/lib/donation-tracking";
 import TaxNotice from "@/components/TaxNotice";
 
 const DONORBOX_SLUG = "international-payments";
@@ -72,11 +73,12 @@ const DonationWidget = () => {
     setLoading(true);
     try {
       const { data, error } = await supabase.functions.invoke("yoco-checkout", {
-        body: { email, name, amount: Math.round(selected * 100) / 100, frequency, origin: window.location.origin },
+        body: { email, name, amount: Math.round(selected * 100) / 100, frequency, consent: donationConsent(), origin: window.location.origin },
       });
       if (error || !data?.redirectUrl) {
         throw new Error(data?.error || error?.message || "Checkout could not be started.");
       }
+      reportDonationCheckout("yoco", Math.round(selected * 100) / 100, "ZAR");
       window.top!.location.href = data.redirectUrl as string;
     } catch (err) {
       console.error(err);
@@ -101,7 +103,7 @@ const DonationWidget = () => {
     setPayfastLoading(true);
     try {
       const { data, error } = await supabase.functions.invoke("payfast-signature", {
-        body: { amount: Math.round(selected * 100) / 100, frequency, name, email, origin: window.location.origin },
+        body: { amount: Math.round(selected * 100) / 100, frequency, name, email, consent: donationConsent(), origin: window.location.origin },
       });
       if (error || !data?.fields || !data?.action) {
         throw new Error(data?.error || error?.message || "Payfast could not be opened.");
@@ -120,6 +122,7 @@ const DonationWidget = () => {
         form.appendChild(input);
       });
       document.body.appendChild(form);
+      reportDonationCheckout("payfast", Math.round(selected * 100) / 100, "ZAR");
       form.submit();
       form.remove();
       setPayfastLoading(false);
@@ -287,7 +290,7 @@ const DonationWidget = () => {
               <Button
                 type="button"
                 size="lg"
-                onClick={() => setIntlOpen((v) => !v)}
+                onClick={() => { if (!intlOpen) reportDonationCheckout("donorbox", selectedDisplay, currency); setIntlOpen((v) => !v); }}
                 aria-expanded={intlOpen}
                 aria-controls="international-panel"
                 className="w-full bg-primary text-primary-foreground hover:bg-primary/90"

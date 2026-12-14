@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { useSiteCopy } from "@/i18n/useSiteCopy";
 import { motion } from "framer-motion";
 import SEO from "@/components/SEO";
@@ -51,6 +52,7 @@ const policies = [
 
 const Policies = () => {
   const tx = useSiteCopy();
+  const { t } = useTranslation();
   return (
   <div>
     <SEO
@@ -129,6 +131,7 @@ const Policies = () => {
 
             <div>
               <h3 className="font-heading text-lg font-semibold mb-2">{tx("6. Cookies and analytics")}</h3>
+              <p className="text-muted-foreground mb-3">{t("donationReceipt.privacyNotice")}</p>
               <p className="text-muted-foreground"> {tx("This website uses cookies and similar technologies to keep the site working and to measure traffic through Google Analytics. You can block or delete cookies in your browser settings; some parts of the site may then not work as intended.")} </p>
             </div>
 

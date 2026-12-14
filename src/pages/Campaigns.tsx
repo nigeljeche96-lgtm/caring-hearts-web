@@ -18,6 +18,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import campaignBg from "@/assets/campaign-bg.jpg";
+import DonationConfirmation from "@/components/DonationConfirmation";
 import DonationWidget from "@/components/DonationWidget";
 
 
@@ -131,6 +132,8 @@ const Campaigns = () => {
           </div>
         </div>
       </section>
+
+      <DonationConfirmation />
 
       {/* Donation checkout */}
       <section className="px-4 mb-12">

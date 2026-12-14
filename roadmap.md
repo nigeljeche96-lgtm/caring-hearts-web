@@ -46,3 +46,10 @@ Inputs needed from owner:
 - [x] Replace outdated events with 2027 editions and dates to be confirmed; remove old registration details.
 - [x] Add a localized site-wide back-to-top arrow.
 - [x] Verify events and arrow on desktop and mobile.
+
+## Donation tracking setup
+- [x] Create observation-only Google Ads donation action, leaving campaigns unchanged and paused donation campaign paused.
+- [x] Add private payment records, authenticated payment notifications and consent-gated receipt tracking.
+- [ ] Verify receipt handling, consent gates, duplicates and build.
+- [ ] Connect Yoco payment notifications (requires provider-issued webhook secret).
+- [ ] Confirm Donorbox completed-gift measurement (requires Donorbox account setup).

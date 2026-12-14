@@ -448,5 +448,20 @@
       "tip2": "Keep simple routines: eat, sleep and move a little each day.",
       "tip3": "Share memories with people who knew your loved one, or join a support group."
     }
-  }
+  },
+  "donationReceipt": {
+    "paidTitle": "Thank you for your donation",
+    "paidText": "Your payment provider has confirmed your gift. Thank you for supporting our work.",
+    "pendingTitle": "Payment confirmation pending",
+    "pendingText": "We have not yet confirmed this payment. Please check your payment-provider receipt before trying again.",
+    "checkingTitle": "Checking your donation",
+    "checkingText": "We are checking your payment confirmation.",
+    "cancelledTitle": "Checkout cancelled",
+    "cancelledText": "Your checkout was cancelled. You can choose an amount and try again.",
+    "failedTitle": "Payment not completed",
+    "failedText": "Please check with your payment provider before trying again.",
+    "checkAgain": "Check payment confirmation",
+    "cookieNotice": "We use essential cookies to run this site. With your permission, Google Analytics measures visits and donation checkout activity; Google Ads measures confirmed donations and helps improve our campaigns, and Google AdSense shows ads. Nothing optional loads until you choose.",
+    "privacyNotice": "Optional measurement starts only after you accept the relevant cookie category. With advertising consent, Google Ads receives confirmed donation amounts, currency and transaction references to measure and optimise campaigns. With analytics consent, Google Analytics measures checkout activity and confirmed donations. We do not send donor names, email addresses, card details or health information with these events, and enhanced conversions and health-based remarketing are disabled. Use Cookie settings in the footer to reject or withdraw consent. Payment confirmation records are stored privately with checkout-time consent evidence; refusing tracking does not prevent donating."
+}
 }

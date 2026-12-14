@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { createDonation, checkoutSchema } from "../_shared/donations.ts";
 import { safeOrigin } from "../_shared/allowedOrigin.ts";
 
 const corsHeaders = {
@@ -29,20 +30,21 @@ Deno.serve(async (req) => {
       return json({ error: "Payfast is not configured." }, 500);
     }
 
-    const { amount, frequency, name, email, origin } = await req.json();
-    const value = Number(amount);
-    if (!Number.isFinite(value) || value < 5 || value > 1_000_000) {
-      return json({ error: "Please choose an amount between R5 and R1 000 000." }, 400);
-    }
+    const parsed = checkoutSchema.safeParse(await req.json().catch(() => ({})));
+    if (!parsed.success) return json({ error: parsed.error.flatten().fieldErrors }, 400);
+    const { amount: value, frequency, name, email, consent, origin } = parsed.data;
     const monthly = frequency === "monthly";
     const site = safeOrigin(origin);
+    const donation = await createDonation("payfast", value, consent);
 
     // Order matters: the signature is built from the fields in this exact order.
     const fields: Array<[string, string]> = [
       ["merchant_id", merchantId],
       ["merchant_key", merchantKey],
-      ["return_url", `${site}/donation?status=success`],
+      ["return_url", `${site}/donation?status=success#receipt=${donation.token}`],
       ["cancel_url", `${site}/donation?status=cancelled`],
+      ["notify_url", `${Deno.env.get("SUPABASE_URL")}/functions/v1/payfast-notify`],
+      ["m_payment_id", donation.id],
     ];
     if (typeof name === "string" && name.trim()) fields.push(["name_first", name.trim().slice(0, 80)]);
     if (typeof email === "string" && email.includes("@")) {
@@ -70,7 +72,7 @@ Deno.serve(async (req) => {
       fields: Object.fromEntries([...fields, ["signature", signature]]),
     });
   } catch (err) {
-    console.error("payfast-signature failed", err);
+    console.error("payfast-signature failed");
     return json({ error: "Payfast could not start the payment." }, 500);
   }
 });

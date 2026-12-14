@@ -8,3 +8,6 @@
 - Keep TV shows and episodes in src/data/tvShows.ts; the TV Shows page renders every show from it, so new published episodes need only a data entry.
 
 - Keep the site-wide back-to-top control in ScrollToTop alongside route scrolling, with localized labels and reduced-motion support.
+
+- Donation conversions must use private provider-confirmed payment records and real amount/currency/transaction ID; never trust return URL status. Receipt capabilities are stripped before tracking loads, and an atomic measurement claim prevents duplicate reporting.
+- Donation measurement requires both checkout-time and current category consent; blocked outcomes are not replayed after later acceptance. Keep enhanced conversions and health-based remarketing disabled.

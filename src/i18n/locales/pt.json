@@ -1377,5 +1377,20 @@
       "tip2": "Mantenha rotinas simples: coma, durma e mexa-se um pouco todos os dias.",
       "tip3": "Partilhe memórias com quem conhecia o seu ente querido ou junte-se a um grupo de apoio."
     }
-  }
+  },
+  "donationReceipt": {
+    "paidTitle": "Obrigado pelo seu donativo",
+    "paidText": "O seu prestador de pagamentos confirmou o donativo. Obrigado por apoiar o nosso trabalho.",
+    "pendingTitle": "Confirmação do pagamento pendente",
+    "pendingText": "Ainda não confirmámos este pagamento. Verifique o recibo do seu prestador antes de tentar novamente.",
+    "checkingTitle": "A verificar o seu donativo",
+    "checkingText": "Estamos a verificar a confirmação do pagamento.",
+    "cancelledTitle": "Pagamento cancelado",
+    "cancelledText": "O pagamento foi cancelado. Pode escolher um valor e tentar novamente.",
+    "failedTitle": "Pagamento não concluído",
+    "failedText": "Verifique com o seu prestador de pagamentos antes de tentar novamente.",
+    "checkAgain": "Verificar confirmação",
+    "cookieNotice": "Usamos cookies essenciais para o funcionamento do site. Com a sua autorização, o Google Analytics mede visitas e atividades de doação; o Google Ads mede donativos confirmados e melhora as campanhas, e o Google AdSense apresenta anúncios. Nada opcional é carregado antes da sua escolha.",
+    "privacyNotice": "A medição opcional começa apenas após aceitar a categoria de cookies correspondente. Com consentimento publicitário, o Google Ads recebe valores, moedas e referências de donativos confirmados para medir e otimizar campanhas. Com consentimento analítico, o Google Analytics mede atividades de pagamento e donativos confirmados. Não enviamos nomes, e-mails, dados de cartões ou informações de saúde nestes eventos. Conversões melhoradas e remarketing baseado na saúde estão desativados. Use as definições de cookies no rodapé para recusar ou retirar o consentimento. Os registos de confirmação são privados e incluem o consentimento no momento do pagamento; recusar o rastreamento não impede doar."
+}
 }

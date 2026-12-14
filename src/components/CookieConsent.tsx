@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -7,6 +8,7 @@ import { applyConsent, readConsent, saveConsent, OPEN_SETTINGS_EVENT, CONSENT_KE
 
 const CookieConsent = () => {
   const tx = useSiteCopy();
+  const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const [customize, setCustomize] = useState(false);
   const [analytics, setAnalytics] = useState(false);
@@ -54,7 +56,7 @@ const CookieConsent = () => {
     >
       <h2 className="font-heading text-lg font-semibold mb-2">{tx("We value your privacy")}</h2>
       <p className="text-sm text-muted-foreground mb-4">
-        {tx("We use essential cookies to run this site. With your permission, we also use Google Analytics to understand visits and Google AdSense to show ads. Nothing optional loads until you choose.")}{" "}
+        {t("donationReceipt.cookieNotice")}{" "}
         <Link to="/policies#privacy" className="underline text-primary">{tx("Privacy Policy")}</Link>
       </p>
 

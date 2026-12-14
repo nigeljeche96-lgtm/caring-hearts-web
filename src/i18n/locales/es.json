@@ -1377,5 +1377,20 @@
       "tip2": "Mantén rutinas sencillas: come, duerme y muévete un poco cada día.",
       "tip3": "Comparte recuerdos con quienes conocían a tu ser querido o únete a un grupo de apoyo."
     }
-  }
+  },
+  "donationReceipt": {
+    "paidTitle": "Gracias por tu donación",
+    "paidText": "Tu proveedor de pagos ha confirmado tu donación. Gracias por apoyar nuestro trabajo.",
+    "pendingTitle": "Confirmación de pago pendiente",
+    "pendingText": "Aún no hemos confirmado este pago. Comprueba el recibo de tu proveedor antes de volver a intentarlo.",
+    "checkingTitle": "Comprobando tu donación",
+    "checkingText": "Estamos comprobando la confirmación de tu pago.",
+    "cancelledTitle": "Pago cancelado",
+    "cancelledText": "Has cancelado el pago. Puedes elegir un importe y volver a intentarlo.",
+    "failedTitle": "Pago no completado",
+    "failedText": "Consulta con tu proveedor de pagos antes de volver a intentarlo.",
+    "checkAgain": "Comprobar confirmación",
+    "cookieNotice": "Usamos cookies esenciales para que el sitio funcione. Con tu permiso, Google Analytics mide visitas y actividad de donaciones; Google Ads mide donaciones confirmadas y mejora nuestras campañas, y Google AdSense muestra anuncios. Nada opcional se carga hasta que elijas.",
+    "privacyNotice": "La medición opcional comienza solo después de aceptar la categoría de cookies correspondiente. Con consentimiento publicitario, Google Ads recibe importes, monedas y referencias de donaciones confirmadas para medir y optimizar campañas. Con consentimiento analítico, Google Analytics mide la actividad de pago y las donaciones confirmadas. No enviamos nombres, correos, datos de tarjetas ni información de salud con estos eventos. Las conversiones mejoradas y el remarketing basado en salud están desactivados. Usa los ajustes de cookies al pie de página para rechazar o retirar tu consentimiento. Los registros de confirmación son privados e incluyen el consentimiento al iniciar el pago; rechazar el seguimiento no impide donar."
+}
 }

@@ -1377,5 +1377,20 @@
       "tip2": "Gardez des routines simples : manger, dormir et bouger un peu chaque jour.",
       "tip3": "Partagez des souvenirs avec ceux qui connaissaient votre proche, ou rejoignez un groupe de soutien."
     }
-  }
+  },
+  "donationReceipt": {
+    "paidTitle": "Merci pour votre don",
+    "paidText": "Votre prestataire de paiement a confirmé votre don. Merci de soutenir notre travail.",
+    "pendingTitle": "Confirmation du paiement en attente",
+    "pendingText": "Nous n’avons pas encore confirmé ce paiement. Vérifiez le reçu de votre prestataire avant de réessayer.",
+    "checkingTitle": "Vérification de votre don",
+    "checkingText": "Nous vérifions la confirmation de votre paiement.",
+    "cancelledTitle": "Paiement annulé",
+    "cancelledText": "Vous avez annulé le paiement. Vous pouvez choisir un montant et réessayer.",
+    "failedTitle": "Paiement non effectué",
+    "failedText": "Vérifiez auprès de votre prestataire de paiement avant de réessayer.",
+    "checkAgain": "Vérifier la confirmation",
+    "cookieNotice": "Nous utilisons des cookies essentiels au fonctionnement du site. Avec votre autorisation, Google Analytics mesure les visites et les démarches de don ; Google Ads mesure les dons confirmés et améliore nos campagnes, et Google AdSense affiche des annonces. Aucun outil facultatif ne se charge avant votre choix.",
+    "privacyNotice": "La mesure facultative commence uniquement après votre consentement à la catégorie concernée. Avec le consentement publicitaire, Google Ads reçoit les montants des dons confirmés, leur devise et leur référence pour mesurer et optimiser les campagnes. Avec le consentement analytique, Google Analytics mesure les démarches de paiement et les dons confirmés. Nous ne transmettons ni noms, ni adresses e-mail, ni informations bancaires ou de santé avec ces événements. Les conversions améliorées et le remarketing lié à la santé sont désactivés. Utilisez les paramètres des cookies en bas de page pour refuser ou retirer votre consentement. Les confirmations sont conservées de manière privée avec le consentement au moment du paiement ; refuser le suivi n’empêche pas de donner."
+}
 }

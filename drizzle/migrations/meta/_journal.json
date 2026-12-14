@@ -29,6 +29,13 @@
       "when": 1795004986438,
       "tag": "0003_restrict_role_and_availability_functions",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797286072532,
+      "tag": "0004_donation_payment_confirmation",
+      "breakpoints": true
     }
   ]
 }

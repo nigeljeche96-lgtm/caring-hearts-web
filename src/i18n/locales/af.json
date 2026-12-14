@@ -1377,5 +1377,20 @@
       "tip2": "Hou eenvoudige roetines: eet, slaap en beweeg elke dag 'n bietjie.",
       "tip3": "Deel herinneringe met mense wat jou geliefde geken het, of sluit by 'n ondersteuningsgroep aan."
     }
-  }
+  },
+  "donationReceipt": {
+    "paidTitle": "Dankie vir jou skenking",
+    "paidText": "Jou betaalverskaffer het jou skenking bevestig. Dankie dat jy ons werk ondersteun.",
+    "pendingTitle": "Betaling wag op bevestiging",
+    "pendingText": "Ons het nog nie hierdie betaling bevestig nie. Gaan jou betaalverskaffer se kwitansie na voordat jy weer probeer.",
+    "checkingTitle": "Ons gaan jou skenking na",
+    "checkingText": "Ons gaan jou betalingsbevestiging na.",
+    "cancelledTitle": "Uitbetaling gekanselleer",
+    "cancelledText": "Jy het die betaalproses gekanselleer. Kies ’n bedrag en probeer weer.",
+    "failedTitle": "Betaling nie voltooi nie",
+    "failedText": "Gaan eers by jou betaalverskaffer na voordat jy weer probeer.",
+    "checkAgain": "Gaan betalingsbevestiging na",
+    "cookieNotice": "Ons gebruik noodsaaklike koekies om die webwerf te bedryf. Met jou toestemming meet Google Analytics besoeke en skenkingsaktiwiteit; Google Ads meet bevestigde skenkings en help ons veldtogte verbeter, en Google AdSense wys advertensies. Niks opsioneel laai voordat jy kies nie.",
+    "privacyNotice": "Opsionele meting begin eers nadat jy die toepaslike koekiekategorie aanvaar. Met advertensietoestemming ontvang Google Ads bevestigde skenkingsbedrae, geldeenhede en transaksieverwysings om veldtogte te meet en te verbeter. Met ontledingstoestemming meet Google Analytics betaalaktiwiteit en bevestigde skenkings. Ons stuur nie skenkersname, e-posadresse, kaartbesonderhede of gesondheidsinligting met hierdie gebeure nie; verbeterde omskakelings en gesondheidsgebaseerde herbemarking is afgeskakel. Gebruik Koekie-instellings onderaan om toestemming te weier of te onttrek. Betalingsbevestigings word privaat met toestemming by uitbetaling gestoor; jy kan steeds skenk sonder nasporing."
+}
 }
