@@ -50,6 +50,8 @@ Inputs needed from owner:
 ## Donation tracking setup
 - [x] Create observation-only Google Ads donation action, leaving campaigns unchanged and paused donation campaign paused.
 - [x] Add private payment records, authenticated payment notifications and consent-gated receipt tracking.
-- [ ] Verify receipt handling, consent gates, duplicates and build.
-- [ ] Connect Yoco payment notifications (requires provider-issued webhook secret).
+- [x] Verify receipt handling, consent gates, duplicates and build (16 tests, browser simulations and deployed receipt checks).
+- [ ] Connect Yoco payment notifications (provider-issued signing secret entry was skipped).
 - [ ] Confirm Donorbox completed-gift measurement (requires Donorbox account setup).
+
+- [ ] Verify a real provider-confirmed donation and Google Ads receipt after publication; no real payments were made in tests.
